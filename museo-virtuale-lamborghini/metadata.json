@@ -1,0 +1,6 @@
+{
+  "name": "Museo Virtuale Lamborghini",
+  "description": "Musée virtuel Lamborghini en 3D WebGL à la première personne façon Salon de l'Auto avec modèles GLB interactifs 360° et simulateur Drag Race 400 m.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
