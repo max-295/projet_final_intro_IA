@@ -25,13 +25,29 @@ export const CarSpecModal: React.FC<CarSpecModalProps> = ({
   useEffect(() => {
     if (!car) return;
     const handleKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
+      if (
+        e.key === 'Escape' ||
+        e.code === 'KeyE' ||
+        e.key === 'e' ||
+        e.key === 'E' ||
+        e.code === 'Space'
+      ) {
+        e.preventDefault();
         onClose();
+      } else if (e.key === '1') {
+        e.preventDefault();
+        onPickP1(car.id);
+      } else if (e.key === '2') {
+        e.preventDefault();
+        onPickP2(car.id);
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        onLaunchDragRace(car.id);
       }
     };
     window.addEventListener('keydown', handleKey);
     return () => window.removeEventListener('keydown', handleKey);
-  }, [car, onClose]);
+  }, [car, onClose, onPickP1, onPickP2, onLaunchDragRace]);
 
   if (!car) return null;
 
@@ -50,14 +66,28 @@ export const CarSpecModal: React.FC<CarSpecModalProps> = ({
         className="relative w-full max-w-6xl max-h-[92vh] bg-[#0f131d] border border-amber-400/35 rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <button
-          type="button"
-          onClick={onClose}
-          aria-label="Fermer la fiche technique"
-          className="absolute top-3.5 right-3.5 z-10 w-9 h-9 rounded-lg bg-slate-900/90 border border-white/15 text-slate-200 hover:bg-amber-500 hover:text-black hover:border-amber-400 flex items-center justify-center transition-colors cursor-pointer"
-        >
-          <X className="w-4 h-4" />
-        </button>
+        <div className="absolute top-3.5 right-3.5 z-10 flex items-center gap-2">
+          <div className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-black/70 border border-amber-400/40 text-amber-300 text-xs font-semibold shadow-inner">
+            <span className="text-[10px] uppercase tracking-wider text-amber-400 font-bold">Sortir :</span>
+            <kbd className="px-1.5 py-0.5 rounded bg-slate-900 border border-white/20 font-mono text-white text-[11px]">
+              Échap
+            </kbd>
+            <span className="text-slate-400 text-[10px]">ou</span>
+            <kbd className="px-1.5 py-0.5 rounded bg-slate-900 border border-white/20 font-mono text-white text-[11px]">
+              E
+            </kbd>
+          </div>
+
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Fermer la fiche technique (Échap ou E)"
+            title="Fermer la fiche technique (Échap ou E)"
+            className="w-9 h-9 rounded-lg bg-slate-900/90 border border-white/15 text-slate-200 hover:bg-amber-500 hover:text-black hover:border-amber-400 flex items-center justify-center transition-colors cursor-pointer"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        </div>
 
         {/* Colonne gauche : Rendu 3D GLB local Three.js avec OrbitControls */}
         <div className="flex flex-col bg-[#07090e] border-b lg:border-b-0 lg:border-r border-white/10">

@@ -808,13 +808,26 @@ export class MuseumSceneController {
     ctx.fillStyle = `#${new THREE.Color(colorHex).getHexString()}`;
     ctx.fillRect(0, 0, 768, 14);
     ctx.fillRect(0, 178, 768, 14);
-    ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 44px sans-serif';
+    const maxTextWidth = 712;
+
+    let titleSize = 44;
     ctx.textAlign = 'center';
-    ctx.fillText(title, 384, 94);
+    ctx.font = `bold ${titleSize}px sans-serif`;
+    while (titleSize > 24 && ctx.measureText(title).width > maxTextWidth) {
+      titleSize -= 2;
+      ctx.font = `bold ${titleSize}px sans-serif`;
+    }
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText(title, 384, 92, maxTextWidth);
+
+    let subSize = 24;
+    ctx.font = `${subSize}px sans-serif`;
+    while (subSize > 15 && ctx.measureText(subtitle).width > maxTextWidth) {
+      subSize -= 1;
+      ctx.font = `${subSize}px sans-serif`;
+    }
     ctx.fillStyle = '#cbd5e1';
-    ctx.font = '24px sans-serif';
-    ctx.fillText(subtitle, 384, 142);
+    ctx.fillText(subtitle, 384, 142, maxTextWidth);
 
     const tex = new THREE.CanvasTexture(canvas);
     tex.colorSpace = THREE.SRGBColorSpace;
@@ -1032,7 +1045,7 @@ export class MuseumSceneController {
     if (hits.length > 0 && hits[0].distance < 18) {
       const data = hits[0].object.userData;
       if (data.type === 'car') {
-        this.releasePointerLock();
+        // Préserve la visée FPS active sans relâcher le verrouillage souris
         this.callbacks.onSelectCar(data.car);
       } else if (data.type === 'dragrace') {
         this.releasePointerLock();
@@ -1044,7 +1057,7 @@ export class MuseumSceneController {
   private _triggerHoveredInteraction() {
     if (!this.hoveredTarget) return;
     if (this.hoveredTarget.type === 'car') {
-      this.releasePointerLock();
+      // Préserve la visée FPS active sans relâcher le verrouillage souris
       this.callbacks.onSelectCar(this.hoveredTarget.car);
     } else if (this.hoveredTarget.type === 'dragrace') {
       this.releasePointerLock();
@@ -1066,11 +1079,13 @@ export class MuseumSceneController {
     }
   }
 
-  setPaused(flag: boolean) {
+  setPaused(flag: boolean, releaseLock: boolean = false) {
     this.paused = flag;
     if (flag) {
       this.keys.clear();
-      this.releasePointerLock();
+      if (releaseLock) {
+        this.releasePointerLock();
+      }
     }
   }
 

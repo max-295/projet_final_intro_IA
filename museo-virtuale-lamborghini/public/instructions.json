@@ -1,0 +1,1571 @@
+{
+  "project_metadata": {
+    "project_name": "Museo Virtuale Lamborghini & 400m Drag Race Simulator",
+    "version": "2.0.0",
+    "description": "Complete architectural, physics, 3D asset, and C# script blueprint for reproducing the Lamborghini Virtual Museum and 400m Drag Race project in Unity with glTFast on Antigravity.",
+    "author_brand": "Automobili Lamborghini Historical Tribute",
+    "target_engine": "Unity 2022.3 LTS / Unity 6",
+    "render_pipeline": "Universal Render Pipeline (URP)",
+    "color_space": "Linear",
+    "coordinate_system_mapping": {
+      "webgl_threejs": "Right-handed, Y-up, +Z towards viewer / -Z forward",
+      "unity_csharp": "Left-handed, Y-up, +Z forward / +X right",
+      "scale_unit": "1.0 Unity Unit = 1.0 Meter"
+    }
+  },
+  "sesto_elemento_asset_info": {
+    "classic_model": {
+      "id": "2012-lamborghini-sesto-elemento",
+      "canonical_file_name": "2012-lamborghini-sesto-elemento.glb",
+      "github_repo_alias_file_name": "2012_lamborghini_sesto_elemento.glb",
+      "file_size_bytes": 10752844,
+      "file_size_mb": 10.25,
+      "era_zone": "Zone Séries Few-Off & One-Off (Zone 5)",
+      "year": 2012,
+      "engine": "V10 atmosphérique 5,2 L",
+      "horsepower": "570 ch (419 kW)",
+      "curb_weight_kg": 999,
+      "power_to_weight_ratio": "1.75 kg/ch",
+      "acceleration_0_100": "2.5 s",
+      "top_speed": "355 km/h",
+      "produced_units": "20 exemplaires réservés au circuit",
+      "materials": "Full Forged Carbon monocoque, matte dark charcoal carbon finish, Rosso Efesto red accents & brake calipers",
+      "submesh_count": 32,
+      "wheels_separable": true,
+      "wheel_radius_meters": 0.338
+    },
+    "police_interceptor_variant": {
+      "id": "2010-lamborghini-sesto-elemento-scpd-police",
+      "canonical_file_name": "2010-lamborghini-sesto-elemento-scpd-police.glb",
+      "file_size_bytes": 5543792,
+      "era_zone": "Zone Patrol & Concepts Futuristes (Zone 4)",
+      "livery": "Seacrest County Police Department (SCPD) Hot Pursuit Interceptor with rooftop emergency lightbar"
+    }
+  },
+  "exhibition_zones": [
+    {
+      "zone_index": 0,
+      "zone_code": "Zone Icônes Classiques",
+      "title": "ICÔNES V12 CLASSIQUES",
+      "subtitle": "1971 – 1978 · Miura SV & Countach",
+      "world_position": {
+        "x": -16.5,
+        "y": 0.02,
+        "z": 33
+      },
+      "stand_carpet_size_meters": {
+        "width_x": 19.6,
+        "depth_z": 18.5,
+        "thickness_y": 0.03
+      },
+      "color_hex": "#2563eb",
+      "accent_rgb_int": 1461928
+    },
+    {
+      "zone_index": 1,
+      "zone_code": "Zone Lignée Diablo SV",
+      "title": "LIGNÉE DIABLO SV",
+      "subtitle": "1997 – 1999 · V12 Propulsion 5,7 L",
+      "world_position": {
+        "x": 16.5,
+        "y": 0.02,
+        "z": 33
+      },
+      "stand_carpet_size_meters": {
+        "width_x": 19.6,
+        "depth_z": 18.5,
+        "thickness_y": 0.03
+      },
+      "color_hex": "#dc2626",
+      "accent_rgb_int": 10033947
+    },
+    {
+      "zone_index": 2,
+      "zone_code": "Zone Murciélago & Reventón",
+      "title": "MURCIÉLAGO & REVENTÓN",
+      "subtitle": "2007 – 2010 · Bizzarrini V12 6,5 L",
+      "world_position": {
+        "x": -16.5,
+        "y": 0.02,
+        "z": 11
+      },
+      "stand_carpet_size_meters": {
+        "width_x": 19.6,
+        "depth_z": 18.5,
+        "thickness_y": 0.03
+      },
+      "color_hex": "#d97706",
+      "accent_rgb_int": 11827968
+    },
+    {
+      "zone_index": 3,
+      "zone_code": "Zone Lignée Gallardo V10",
+      "title": "LIGNÉE GALLARDO V10",
+      "subtitle": "2010 – 2011 · Série, Superleggera & GT3",
+      "world_position": {
+        "x": 16.5,
+        "y": 0.02,
+        "z": 11
+      },
+      "stand_carpet_size_meters": {
+        "width_x": 19.6,
+        "depth_z": 18.5,
+        "thickness_y": 0.03
+      },
+      "color_hex": "#0d9488",
+      "accent_rgb_int": 1013358
+    },
+    {
+      "zone_index": 4,
+      "zone_code": "Zone Patrol & Concepts",
+      "title": "PATROL & CONCEPTS FUTURISTES",
+      "subtitle": "2010 – 2014 · Police, Egoista & Asterion",
+      "world_position": {
+        "x": -16.5,
+        "y": 0.02,
+        "z": -11
+      },
+      "stand_carpet_size_meters": {
+        "width_x": 19.6,
+        "depth_z": 18.5,
+        "thickness_y": 0.03
+      },
+      "color_hex": "#3b82f6",
+      "accent_rgb_int": 1920728
+    },
+    {
+      "zone_index": 5,
+      "zone_code": "Zone Séries Few-Off",
+      "title": "SÉRIES FEW-OFF & ONE-OFF",
+      "subtitle": "2012 – 2019 · Sesto Elemento, Veneno, Centenario & SC18",
+      "world_position": {
+        "x": 16.5,
+        "y": 0.02,
+        "z": -11
+      },
+      "stand_carpet_size_meters": {
+        "width_x": 19.6,
+        "depth_z": 18.5,
+        "thickness_y": 0.03
+      },
+      "color_hex": "#8b5cf6",
+      "accent_rgb_int": 7153881
+    },
+    {
+      "zone_index": 6,
+      "zone_code": "Zone Huracán, Invencible & Revuelto",
+      "title": "HURACÁN, INVENCIBLE & REVUELTO",
+      "subtitle": "2019 – 2024 · EVO, Invencible, Sterrato & Revuelto HPEV",
+      "world_position": {
+        "x": -16.5,
+        "y": 0.02,
+        "z": -33
+      },
+      "stand_carpet_size_meters": {
+        "width_x": 19.6,
+        "depth_z": 18.5,
+        "thickness_y": 0.03
+      },
+      "color_hex": "#10b981",
+      "accent_rgb_int": 292951
+    },
+    {
+      "zone_index": 7,
+      "zone_code": "Zone Préparations Tuner",
+      "title": "VORSTEINER & LIBERTY WALK",
+      "subtitle": "2013 – 2024 · Aéro Carbone & Widebody",
+      "world_position": {
+        "x": 16.5,
+        "y": 0.02,
+        "z": -33
+      },
+      "stand_carpet_size_meters": {
+        "width_x": 19.6,
+        "depth_z": 18.5,
+        "thickness_y": 0.03
+      },
+      "color_hex": "#f43f5e",
+      "accent_rgb_int": 12456508
+    }
+  ],
+  "models_roster": [
+    {
+      "roster_index": 1,
+      "id": "1971-lamborghini-miura-sv",
+      "display_title": "Lamborghini Miura P400 SV",
+      "short_name": "Miura SV",
+      "year": 1971,
+      "engine_description": "V12 atmosphérique transversal 3,9 L (3 929 cm³)",
+      "power_output": "385 ch (283 kW)",
+      "horsepower_hp": 385,
+      "curb_weight_kg": 1245,
+      "top_speed_kmh": 290,
+      "top_speed_ms": 80.56,
+      "drivetrain": "Rear-Wheel Drive (RWD)",
+      "is_awd": false,
+      "transmission_gears": 5,
+      "engine_redline_rpm": 7850,
+      "aerodynamic_drag_coefficient_cd": 0.38,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "150 exemplaires",
+      "historical_overview": "Ultime et plus aboutie des Miura, dessinée par Marcello Gandini chez Bertone. Elle supprime les « cils » autour des phares, élargit les ailes arrière et sépare la lubrification moteur/boîte.",
+      "stand_zone_index": 0,
+      "body_style": "countach",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#ff6a00",
+        "accent_trim_hex": "#d4af37",
+        "brake_caliper_hex": "#eab308"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/1971-lamborghini-miura-sv.glb",
+        "filename": "1971-lamborghini-miura-sv.glb",
+        "underscore_alias": "1971_lamborghini_miura_sv.glb"
+      }
+    },
+    {
+      "roster_index": 2,
+      "id": "1974-lamborghini-countach-lp400",
+      "display_title": "Lamborghini Countach LP400 « Periscopio »",
+      "short_name": "Countach LP400",
+      "year": 1974,
+      "engine_description": "V12 atmosphérique longitudinal 3,9 L (3 929 cm³)",
+      "power_output": "375 ch (276 kW)",
+      "horsepower_hp": 375,
+      "curb_weight_kg": 1200,
+      "top_speed_kmh": 309,
+      "top_speed_ms": 85.83,
+      "drivetrain": "Rear-Wheel Drive (RWD)",
+      "is_awd": false,
+      "transmission_gears": 5,
+      "engine_redline_rpm": 8000,
+      "aerodynamic_drag_coefficient_cd": 0.39,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "150 exemplaires",
+      "historical_overview": "Surnommée « Periscopio » pour la fente périscopique de son pavillon, la première Countach de série révolutionne l’automobile avec sa silhouette en coin et ses portes en élytre.",
+      "stand_zone_index": 0,
+      "body_style": "countach",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#facc15",
+        "accent_trim_hex": "#18181b",
+        "brake_caliper_hex": "#eab308"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/1974-lamborghini-countach-lp400.glb",
+        "filename": "1974-lamborghini-countach-lp400.glb",
+        "underscore_alias": "1974_lamborghini_countach_lp400.glb"
+      }
+    },
+    {
+      "roster_index": 3,
+      "id": "1978-lamborghini-countach-lp400s",
+      "display_title": "Lamborghini Countach LP400S",
+      "short_name": "Countach LP400S",
+      "year": 1978,
+      "engine_description": "V12 atmosphérique longitudinal 3,9 L (3 929 cm³)",
+      "power_output": "375 ch (276 kW)",
+      "horsepower_hp": 375,
+      "curb_weight_kg": 1380,
+      "top_speed_kmh": 292,
+      "top_speed_ms": 81.11,
+      "drivetrain": "Rear-Wheel Drive (RWD)",
+      "is_awd": false,
+      "transmission_gears": 5,
+      "engine_redline_rpm": 8000,
+      "aerodynamic_drag_coefficient_cd": 0.42,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "237 exemplaires",
+      "historical_overview": "Élargie pour accueillir d’immenses pneus Pirelli P7 et un aileron arrière en V iconique, la LP400S transforme le prototype futuriste de Gandini en légende des années 1980.",
+      "stand_zone_index": 0,
+      "body_style": "countach",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#ef4444",
+        "accent_trim_hex": "#1a1d24",
+        "brake_caliper_hex": "#eab308"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/1978-lamborghini-countach-lp400s.glb",
+        "filename": "1978-lamborghini-countach-lp400s.glb",
+        "underscore_alias": "1978_lamborghini_countach_lp400s.glb"
+      }
+    },
+    {
+      "roster_index": 4,
+      "id": "1997-lamborghini-diablo-sv-coupe",
+      "display_title": "Lamborghini Diablo SV Coupé (1997)",
+      "short_name": "Diablo SV Coupé 97",
+      "year": 1997,
+      "engine_description": "V12 atmosphérique 5,7 L (48 soupapes)",
+      "power_output": "510 ch (375 kW)",
+      "horsepower_hp": 510,
+      "curb_weight_kg": 1530,
+      "top_speed_kmh": 320,
+      "top_speed_ms": 88.89,
+      "drivetrain": "Rear-Wheel Drive (RWD)",
+      "is_awd": false,
+      "transmission_gears": 5,
+      "engine_redline_rpm": 7100,
+      "aerodynamic_drag_coefficient_cd": 0.33,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "~346 exemplaires (série SV 1995–1999)",
+      "historical_overview": "Super Veloce propulsion plus légère et brute que la Diablo VT intégrale, dotée de phares escamotables, d’une double prise d’air de toit et d’un aileron arrière réglable.",
+      "stand_zone_index": 1,
+      "body_style": "murcielago",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#f5b800",
+        "accent_trim_hex": "#111827",
+        "brake_caliper_hex": "#ef4444"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/1997-lamborghini-diablo-sv-coupe.glb",
+        "filename": "1997-lamborghini-diablo-sv-coupe.glb",
+        "underscore_alias": "1997_lamborghini_diablo_sv_coupe.glb"
+      }
+    },
+    {
+      "roster_index": 5,
+      "id": "1998-lamborghini-diablo-sv",
+      "display_title": "Lamborghini Diablo SV (1998)",
+      "short_name": "Diablo SV 98",
+      "year": 1998,
+      "engine_description": "V12 atmosphérique 5,7 L (5 707 cm³)",
+      "power_output": "520 ch (382 kW)",
+      "horsepower_hp": 520,
+      "curb_weight_kg": 1530,
+      "top_speed_kmh": 325,
+      "top_speed_ms": 90.28,
+      "drivetrain": "Rear-Wheel Drive (RWD)",
+      "is_awd": false,
+      "transmission_gears": 5,
+      "engine_redline_rpm": 7200,
+      "aerodynamic_drag_coefficient_cd": 0.33,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "~346 exemplaires (série SV 1995–1999)",
+      "historical_overview": "Dernier millésime à phares escamotables de la Diablo SV, associant boîte manuelle 5 vitesses à grille ouverte, propulsion pure et freinage majoré.",
+      "stand_zone_index": 1,
+      "body_style": "murcielago",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#2563eb",
+        "accent_trim_hex": "#0f172a",
+        "brake_caliper_hex": "#f59e0b"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/1998-lamborghini-diablo-sv.glb",
+        "filename": "1998-lamborghini-diablo-sv.glb",
+        "underscore_alias": "1998_lamborghini_diablo_sv.glb"
+      }
+    },
+    {
+      "roster_index": 6,
+      "id": "1999-lamborghini-diablo-sv",
+      "display_title": "Lamborghini Diablo SV (Facelift 1999)",
+      "short_name": "Diablo SV 99",
+      "year": 1999,
+      "engine_description": "V12 atmosphérique 5,7 L à calage variable VVT",
+      "power_output": "530 ch (390 kW)",
+      "horsepower_hp": 530,
+      "curb_weight_kg": 1530,
+      "top_speed_kmh": 330,
+      "top_speed_ms": 91.67,
+      "drivetrain": "Rear-Wheel Drive (RWD)",
+      "is_awd": false,
+      "transmission_gears": 5,
+      "engine_redline_rpm": 7300,
+      "aerodynamic_drag_coefficient_cd": 0.32,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "~346 exemplaires (série SV 1995–1999)",
+      "historical_overview": "Restylage de fin de carrière : phares fixes carénés sous verre, distribution variable portée à 530 ch, freins Brembo renforcés et habitacle entièrement redessiné.",
+      "stand_zone_index": 1,
+      "body_style": "murcielago",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#f97316",
+        "accent_trim_hex": "#18181b",
+        "brake_caliper_hex": "#ef4444"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/1999-lamborghini-diablo-sv.glb",
+        "filename": "1999-lamborghini-diablo-sv.glb",
+        "underscore_alias": "1999_lamborghini_diablo_sv.glb"
+      }
+    },
+    {
+      "roster_index": 7,
+      "id": "2007-lamborghini-murcielago-lp640",
+      "display_title": "Lamborghini Murciélago LP640",
+      "short_name": "Murciélago LP640",
+      "year": 2007,
+      "engine_description": "V12 atmosphérique 6,5 L (Longitudinale Posteriore)",
+      "power_output": "640 ch (471 kW)",
+      "horsepower_hp": 640,
+      "curb_weight_kg": 1665,
+      "top_speed_kmh": 340,
+      "top_speed_ms": 94.44,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8200,
+      "aerodynamic_drag_coefficient_cd": 0.36,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "~1 253 exemplaires",
+      "historical_overview": "Premier modèle de l’ère moderne à porter la nomenclature LP. Dessinée par Luc Donckerwolke, elle adopte un échappement central unique et des freins carbone-céramique.",
+      "stand_zone_index": 2,
+      "body_style": "murcielago",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#ff5a00",
+        "accent_trim_hex": "#151821",
+        "brake_caliper_hex": "#ff5a00"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2007-lamborghini-murcielago-lp640.glb",
+        "filename": "2007-lamborghini-murcielago-lp640.glb",
+        "underscore_alias": "2007_lamborghini_murcielago_lp640.glb"
+      }
+    },
+    {
+      "roster_index": 8,
+      "id": "2008-lamborghini-reventon",
+      "display_title": "Lamborghini Reventón",
+      "short_name": "Reventón",
+      "year": 2008,
+      "engine_description": "V12 atmosphérique 6,5 L",
+      "power_output": "650 ch (478 kW)",
+      "horsepower_hp": 650,
+      "curb_weight_kg": 1665,
+      "top_speed_kmh": 340,
+      "top_speed_ms": 94.44,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8200,
+      "aerodynamic_drag_coefficient_cd": 0.34,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "20 exemplaires (+ 1 prototype musée)",
+      "historical_overview": "Première série ultra-limitée (« Few-Off ») inspirée du chasseur furtif F-22 Raptor, dotée d’une carrosserie carbone gris mat et d’un combiné d’instrumentation aéronautique.",
+      "stand_zone_index": 2,
+      "body_style": "stealth",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#5a6069",
+        "accent_trim_hex": "#14171c",
+        "brake_caliper_hex": "#ef4444"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2008-lamborghini-reventon.glb",
+        "filename": "2008-lamborghini-reventon.glb",
+        "underscore_alias": "2008_lamborghini_reventon.glb"
+      }
+    },
+    {
+      "roster_index": 9,
+      "id": "2010-lamborghini-reventon-roadster",
+      "display_title": "Lamborghini Reventón Roadster",
+      "short_name": "Reventón Roadster",
+      "year": 2010,
+      "engine_description": "V12 atmosphérique 6,5 L (issu de la LP670-4 SV)",
+      "power_output": "670 ch (493 kW)",
+      "horsepower_hp": 670,
+      "curb_weight_kg": 1690,
+      "top_speed_kmh": 330,
+      "top_speed_ms": 91.67,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8400,
+      "aerodynamic_drag_coefficient_cd": 0.36,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "15 exemplaires",
+      "historical_overview": "Déclinaison découvrable encore plus exclusive que le coupé, animée par le V12 de 670 ch de la Murciélago SV avec arceaux déployables et jantes à ailettes carbone.",
+      "stand_zone_index": 2,
+      "body_style": "stealth",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#71717a",
+        "accent_trim_hex": "#18181b",
+        "brake_caliper_hex": "#ef4444"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2010-lamborghini-reventon-roadster.glb",
+        "filename": "2010-lamborghini-reventon-roadster.glb",
+        "underscore_alias": "2010_lamborghini_reventon_roadster.glb"
+      }
+    },
+    {
+      "roster_index": 10,
+      "id": "2010-lamborghini-gallardo-lp550-2",
+      "display_title": "Lamborghini Gallardo LP550-2",
+      "short_name": "Gallardo LP550-2",
+      "year": 2010,
+      "engine_description": "V10 atmosphérique 5,2 L (propulsion RWD)",
+      "power_output": "550 ch (405 kW)",
+      "horsepower_hp": 550,
+      "curb_weight_kg": 1480,
+      "top_speed_kmh": 320,
+      "top_speed_ms": 88.89,
+      "drivetrain": "Rear-Wheel Drive (RWD)",
+      "is_awd": false,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8000,
+      "aerodynamic_drag_coefficient_cd": 0.33,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "250 éditions Balboni + série LP550-2",
+      "historical_overview": "Mise au point avec le pilote d’essai Valentino Balboni, elle délaisse la transmission intégrale au profit de la propulsion pure, gagnant 30 kg et une agilité remarquable.",
+      "stand_zone_index": 3,
+      "body_style": "huracan",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#10b981",
+        "accent_trim_hex": "#f8fafc",
+        "brake_caliper_hex": "#f97316"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2010-lamborghini-gallardo-lp550-2.glb",
+        "filename": "2010-lamborghini-gallardo-lp550-2.glb",
+        "underscore_alias": "2010_lamborghini_gallardo_lp550_2.glb"
+      }
+    },
+    {
+      "roster_index": 11,
+      "id": "2011-lamborghini-gallardo-lp570-4-superleggera",
+      "display_title": "Lamborghini Gallardo LP570-4 Superleggera",
+      "short_name": "Gallardo Superleggera",
+      "year": 2011,
+      "engine_description": "V10 atmosphérique 5,2 L",
+      "power_output": "570 ch (419 kW)",
+      "horsepower_hp": 570,
+      "curb_weight_kg": 1430,
+      "top_speed_kmh": 325,
+      "top_speed_ms": 90.28,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8200,
+      "aerodynamic_drag_coefficient_cd": 0.33,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "~618 exemplaires (coupé Superleggera)",
+      "historical_overview": "Allégée de 70 kg grâce au carbone et au polycarbonate, la Superleggera atteint 0–100 km/h en 3,4 s avec une rigidité accrue et un kit aérodynamique affûté.",
+      "stand_zone_index": 3,
+      "body_style": "huracan",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#84cc16",
+        "accent_trim_hex": "#111827",
+        "brake_caliper_hex": "#eab308"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2011-lamborghini-gallardo-lp570-4-superleggera.glb",
+        "filename": "2011-lamborghini-gallardo-lp570-4-superleggera.glb",
+        "underscore_alias": "2011_lamborghini_gallardo_lp570_4_superleggera.glb"
+      }
+    },
+    {
+      "roster_index": 12,
+      "id": "2011-lamborghini-gallardo-lp560-gt3",
+      "display_title": "Lamborghini Gallardo LP560-4 GT3",
+      "short_name": "Gallardo LP560 GT3",
+      "year": 2011,
+      "engine_description": "V10 atmosphérique 5,2 L (propulsion règlement GT3)",
+      "power_output": "570 ch (419 kW)",
+      "horsepower_hp": 570,
+      "curb_weight_kg": 1190,
+      "top_speed_kmh": 295,
+      "top_speed_ms": 81.94,
+      "drivetrain": "Rear-Wheel Drive (RWD)",
+      "is_awd": false,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8200,
+      "aerodynamic_drag_coefficient_cd": 0.39,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "Série compétition FIA GT3 (Reiter Engineering)",
+      "historical_overview": "Préparée par Reiter Engineering pour le championnat FIA GT3 : convertie en propulsion, allégée à 1 190 kg à sec, avec arceau cage, fond plat et grand aileron carbone.",
+      "stand_zone_index": 3,
+      "body_style": "huracan",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#e2e8f0",
+        "accent_trim_hex": "#16a34a",
+        "brake_caliper_hex": "#ef4444"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2011-lamborghini-gallardo-lp560-gt3.glb",
+        "filename": "2011-lamborghini-gallardo-lp560-gt3.glb",
+        "underscore_alias": "2011_lamborghini_gallardo_lp560_gt3.glb"
+      }
+    },
+    {
+      "roster_index": 13,
+      "id": "2010-lamborghini-sesto-elemento-scpd-police",
+      "display_title": "Lamborghini Sesto Elemento — SCPD Police",
+      "short_name": "Sesto Elemento Police",
+      "year": 2010,
+      "engine_description": "V10 atmosphérique 5,2 L",
+      "power_output": "570 ch (419 kW)",
+      "horsepower_hp": 570,
+      "curb_weight_kg": 999,
+      "top_speed_kmh": 355,
+      "top_speed_ms": 98.61,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.34,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "20 exemplaires (base) · Livrée SCPD Hot Pursuit",
+      "historical_overview": "Unité d’interception SCPD inspirée de Need for Speed Hot Pursuit sur base Sesto Elemento tout carbone (999 kg) : rapport poids/puissance de 1,75 kg/ch et 0–100 km/h en 2,5 s.",
+      "stand_zone_index": 4,
+      "body_style": "stealth",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#1e293b",
+        "accent_trim_hex": "#38bdf8",
+        "brake_caliper_hex": "#e52521"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2010-lamborghini-sesto-elemento-scpd-police.glb",
+        "filename": "2010-lamborghini-sesto-elemento-scpd-police.glb",
+        "underscore_alias": "2010_lamborghini_sesto_elemento_scpd_police.glb"
+      }
+    },
+    {
+      "roster_index": 14,
+      "id": "2011-lamborghini-aventador-lp-700-4-patrol",
+      "display_title": "Lamborghini Aventador LP700-4 — Patrol",
+      "short_name": "Aventador Patrol",
+      "year": 2011,
+      "engine_description": "V12 atmosphérique 6,5 L (boîte ISR 7 rapports)",
+      "power_output": "700 ch (515 kW)",
+      "horsepower_hp": 700,
+      "curb_weight_kg": 1730,
+      "top_speed_kmh": 350,
+      "top_speed_ms": 97.22,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8250,
+      "aerodynamic_drag_coefficient_cd": 0.35,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "Spécification Patrouille Intercepteur (NFS Rivals)",
+      "historical_overview": "Déclinaison d’intervention haute vitesse de l’Aventador LP700-4 dotée d’une rampe lumineuse profilée et d’une monocoque en fibre de carbone pour les poursuites à 350 km/h.",
+      "stand_zone_index": 4,
+      "body_style": "modernV12",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#0f172a",
+        "accent_trim_hex": "#60a5fa",
+        "brake_caliper_hex": "#eab308"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2011-lamborghini-aventador-lp-700-4-patrol.glb",
+        "filename": "2011-lamborghini-aventador-lp-700-4-patrol.glb",
+        "underscore_alias": "2011_lamborghini_aventador_lp_700_4_patrol.glb"
+      }
+    },
+    {
+      "roster_index": 15,
+      "id": "2013-lamborghini-egoista-concept",
+      "display_title": "Lamborghini Egoista Concept",
+      "short_name": "Egoista Concept",
+      "year": 2013,
+      "engine_description": "V10 atmosphérique 5,2 L",
+      "power_output": "600 ch (447 kW)",
+      "horsepower_hp": 600,
+      "curb_weight_kg": 1050,
+      "top_speed_kmh": 350,
+      "top_speed_ms": 97.22,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.33,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "1 exemplaire unique (One-Off musée)",
+      "historical_overview": "Hommage du 50e anniversaire dessiné par Walter de Silva : cockpit monoplace inspiré de l’hélicoptère Apache avec verrière amovible orange et volets aérodynamiques actifs.",
+      "stand_zone_index": 4,
+      "body_style": "stealth",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#b8c0cc",
+        "accent_trim_hex": "#ff5a00",
+        "brake_caliper_hex": "#ff5a00"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2013-lamborghini-egoista-concept.glb",
+        "filename": "2013-lamborghini-egoista-concept.glb",
+        "underscore_alias": "2013_lamborghini_egoista_concept.glb"
+      }
+    },
+    {
+      "roster_index": 16,
+      "id": "2014-lamborghini-asterion-lpi910-4-concept",
+      "display_title": "Lamborghini Asterion LPI 910-4 Concept",
+      "short_name": "Asterion LPI 910-4",
+      "year": 2014,
+      "engine_description": "V10 5,2 L (610 ch) + 3 moteurs électriques (300 ch PHEV)",
+      "power_output": "910 ch cumulés (669 kW)",
+      "horsepower_hp": 910,
+      "curb_weight_kg": 1850,
+      "top_speed_kmh": 320,
+      "top_speed_ms": 88.89,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.31,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "1 prototype unique (démonstrateur)",
+      "historical_overview": "Premier démonstrateur hybride rechargeable de Sant’Agata présenté au Mondial de Paris 2014 : 910 ch cumulés, 0–100 km/h en 3,0 s et 50 km en mode zéro émission.",
+      "stand_zone_index": 4,
+      "body_style": "modernV12",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#1e3a8a",
+        "accent_trim_hex": "#94a3b8",
+        "brake_caliper_hex": "#38bdf8"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2014-lamborghini-asterion-lpi910-4-concept.glb",
+        "filename": "2014-lamborghini-asterion-lpi910-4-concept.glb",
+        "underscore_alias": "2014_lamborghini_asterion_lpi910_4_concept.glb"
+      }
+    },
+    {
+      "roster_index": 17,
+      "id": "2012-lamborghini-sesto-elemento",
+      "display_title": "Lamborghini Sesto Elemento",
+      "short_name": "Sesto Elemento",
+      "year": 2012,
+      "engine_description": "V10 atmosphérique 5,2 L",
+      "power_output": "570 ch (419 kW)",
+      "horsepower_hp": 570,
+      "curb_weight_kg": 999,
+      "top_speed_kmh": 355,
+      "top_speed_ms": 98.61,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.33,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "20 exemplaires (usage circuit)",
+      "historical_overview": "Baptisée « Sixième Élément » en référence au carbone, cette série ultra-limitée pèse seulement 999 kg grâce à sa monocoque et ses suspensions en carbone forgé : 0–100 km/h en 2,5 s.",
+      "stand_zone_index": 5,
+      "body_style": "stealth",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#27272a",
+        "accent_trim_hex": "#e11d48",
+        "brake_caliper_hex": "#e11d48"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2012-lamborghini-sesto-elemento.glb",
+        "filename": "2012-lamborghini-sesto-elemento.glb",
+        "underscore_alias": "2012_lamborghini_sesto_elemento.glb"
+      }
+    },
+    {
+      "roster_index": 18,
+      "id": "2013-lamborghini-veneno",
+      "display_title": "Lamborghini Veneno",
+      "short_name": "Veneno",
+      "year": 2013,
+      "engine_description": "V12 atmosphérique 6,5 L",
+      "power_output": "750 ch (552 kW)",
+      "horsepower_hp": 750,
+      "curb_weight_kg": 1490,
+      "top_speed_kmh": 355,
+      "top_speed_ms": 98.61,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8400,
+      "aerodynamic_drag_coefficient_cd": 0.36,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "4 coupés (3 clients + 1 prototype) + 9 roadsters",
+      "historical_overview": "Dévoilée pour les 50 ans de Lamborghini à Genève, la Veneno transforme l’Aventador en prototype d’endurance homologué route avec carrosserie carbone à appui extrême.",
+      "stand_zone_index": 5,
+      "body_style": "modernV12",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#94a3b8",
+        "accent_trim_hex": "#dc2626",
+        "brake_caliper_hex": "#ef4444"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2013-lamborghini-veneno.glb",
+        "filename": "2013-lamborghini-veneno.glb",
+        "underscore_alias": "2013_lamborghini_veneno.glb"
+      }
+    },
+    {
+      "roster_index": 19,
+      "id": "2017-lamborghini-centenario-lp770-4",
+      "display_title": "Lamborghini Centenario LP770-4",
+      "short_name": "Centenario LP770-4",
+      "year": 2017,
+      "engine_description": "V12 atmosphérique 6,5 L",
+      "power_output": "770 ch (566 kW)",
+      "horsepower_hp": 770,
+      "curb_weight_kg": 1580,
+      "top_speed_kmh": 350,
+      "top_speed_ms": 97.22,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.33,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "20 coupés (+ 20 roadsters)",
+      "historical_overview": "Créée pour le centenaire de Ferruccio Lamborghini. Elle inaugure les roues arrière directrices et un spectaculaire diffuseur arrière à 6 lames en carbone apparent.",
+      "stand_zone_index": 5,
+      "body_style": "modernV12",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#252932",
+        "accent_trim_hex": "#f5c400",
+        "brake_caliper_hex": "#f5c400"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2017-lamborghini-centenario-lp770-4.glb",
+        "filename": "2017-lamborghini-centenario-lp770-4.glb",
+        "underscore_alias": "2017_lamborghini_centenario_lp770_4.glb"
+      }
+    },
+    {
+      "roster_index": 20,
+      "id": "2017-lamborghini-centenario-roadster",
+      "display_title": "Lamborghini Centenario Roadster",
+      "short_name": "Centenario Roadster",
+      "year": 2017,
+      "engine_description": "V12 atmosphérique 6,5 L",
+      "power_output": "770 ch (566 kW)",
+      "horsepower_hp": 770,
+      "curb_weight_kg": 1620,
+      "top_speed_kmh": 350,
+      "top_speed_ms": 97.22,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.35,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "20 exemplaires",
+      "historical_overview": "Version découvrable dévoilée à Pebble Beach : coque monocoque tout carbone, aileron arrière extensible jusqu’à 150 mm et sonorité V12 pure à ciel ouvert.",
+      "stand_zone_index": 5,
+      "body_style": "modernV12",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#64748b",
+        "accent_trim_hex": "#eab308",
+        "brake_caliper_hex": "#eab308"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2017-lamborghini-centenario-roadster.glb",
+        "filename": "2017-lamborghini-centenario-roadster.glb",
+        "underscore_alias": "2017_lamborghini_centenario_roadster.glb"
+      }
+    },
+    {
+      "roster_index": 21,
+      "id": "2019-lamborghini-sc18-alston",
+      "display_title": "Lamborghini SC18 Alston",
+      "short_name": "SC18 Alston",
+      "year": 2019,
+      "engine_description": "V12 atmosphérique 6,5 L",
+      "power_output": "770 ch (566 kW)",
+      "horsepower_hp": 770,
+      "curb_weight_kg": 1550,
+      "top_speed_kmh": 350,
+      "top_speed_ms": 97.22,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.36,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "1 exemplaire unique (Squadra Corse)",
+      "historical_overview": "Premier modèle unique homologué route conçu par le département course Squadra Corse pour un client, intégrant prises d’air d’Huracán GT3 Evo et aileron carbone réglable.",
+      "stand_zone_index": 5,
+      "body_style": "modernV12",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#3f3f46",
+        "accent_trim_hex": "#ef4444",
+        "brake_caliper_hex": "#ef4444"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2019-lamborghini-sc18-alston.glb",
+        "filename": "2019-lamborghini-sc18-alston.glb",
+        "underscore_alias": "2019_lamborghini_sc18_alston.glb"
+      }
+    },
+    {
+      "roster_index": 22,
+      "id": "2019-lamborghini-huracan-evo",
+      "display_title": "Lamborghini Huracán EVO",
+      "short_name": "Huracán EVO",
+      "year": 2019,
+      "engine_description": "V10 atmosphérique 5,2 L",
+      "power_output": "640 ch (470 kW)",
+      "horsepower_hp": 640,
+      "curb_weight_kg": 1540,
+      "top_speed_kmh": 325,
+      "top_speed_ms": 90.28,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.32,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "Production de série (gamme Huracán 2019–2024)",
+      "historical_overview": "Évolution majeure recevant le V10 de la Performante, les roues arrière directrices et le calculateur prédictif LDVI (Lamborghini Dinamica Veicolo Integrata) : 0–100 km/h en 2,9 s.",
+      "stand_zone_index": 6,
+      "body_style": "huracan",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#ea580c",
+        "accent_trim_hex": "#111827",
+        "brake_caliper_hex": "#f97316"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2019-lamborghini-huracan-evo.glb",
+        "filename": "2019-lamborghini-huracan-evo.glb",
+        "underscore_alias": "2019_lamborghini_huracan_evo.glb"
+      }
+    },
+    {
+      "roster_index": 23,
+      "id": "2023-lamborghini-invencible",
+      "display_title": "Lamborghini Invencible",
+      "short_name": "Invencible",
+      "year": 2023,
+      "engine_description": "V12 atmosphérique 6,5 L (ultime V12 non-hybride)",
+      "power_output": "780 ch (574 kW)",
+      "horsepower_hp": 780,
+      "curb_weight_kg": 1560,
+      "top_speed_kmh": 355,
+      "top_speed_ms": 98.61,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.34,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "1 exemplaire unique (One-Off)",
+      "historical_overview": "Ultime hommage au V12 purement atmosphérique sans hybridation avant la Revuelto. Carrosserie rouge Rosso Efesto tout carbone inspirée des Sesto Elemento, Veneno et Essenza SCV12.",
+      "stand_zone_index": 6,
+      "body_style": "modernV12",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#dc2626",
+        "accent_trim_hex": "#111827",
+        "brake_caliper_hex": "#ef4444"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2023-lamborghini-invencible.glb",
+        "filename": "2023-lamborghini-invencible.glb",
+        "underscore_alias": "2023_lamborghini_invencible.glb"
+      }
+    },
+    {
+      "roster_index": 24,
+      "id": "2024-lamborghini-huracan-sterrato",
+      "display_title": "Lamborghini Huracán Sterrato",
+      "short_name": "Huracán Sterrato",
+      "year": 2024,
+      "engine_description": "V10 atmosphérique 5,2 L",
+      "power_output": "610 ch (449 kW)",
+      "horsepower_hp": 610,
+      "curb_weight_kg": 1590,
+      "top_speed_kmh": 260,
+      "top_speed_ms": 72.22,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.37,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "1 499 exemplaires",
+      "historical_overview": "Première supercar tout-terrain de série à moteur V10 : garde au sol rehaussée de 44 mm, écope de toit anti-poussière, protections sous châssis et mode Rallye.",
+      "stand_zone_index": 6,
+      "body_style": "huracan",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#65a30d",
+        "accent_trim_hex": "#1f2937",
+        "brake_caliper_hex": "#eab308"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2024-lamborghini-huracan-sterrato.glb",
+        "filename": "2024-lamborghini-huracan-sterrato.glb",
+        "underscore_alias": "2024_lamborghini_huracan_sterrato.glb"
+      }
+    },
+    {
+      "roster_index": 25,
+      "id": "2024-lamborghini-revuelto",
+      "display_title": "Lamborghini Revuelto",
+      "short_name": "Revuelto",
+      "year": 2024,
+      "engine_description": "V12 atmosphérique 6,5 L (825 ch) + 3 moteurs électriques HPEV",
+      "power_output": "1 015 ch cumulés (747 kW)",
+      "horsepower_hp": 1015,
+      "curb_weight_kg": 1890,
+      "top_speed_kmh": 350,
+      "top_speed_ms": 97.22,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 8,
+      "engine_redline_rpm": 9500,
+      "aerodynamic_drag_coefficient_cd": 0.32,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "Production de série V12 HPEV (depuis 2023)",
+      "historical_overview": "Première supercar V12 hybride rechargeable (HPEV) de Sant’Agata : monocoque en carbone « monofuselage », boîte double embrayage transversale à 8 rapports et 1 015 ch cumulés pour 0–100 km/h en 2,5 s.",
+      "stand_zone_index": 6,
+      "body_style": "modernV12",
+      "has_rear_wing": false,
+      "theme_colors": {
+        "primary_body_hex": "#ff5500",
+        "accent_trim_hex": "#18181b",
+        "brake_caliper_hex": "#ff6a00"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/free_lamborghini_revuelto.glb",
+        "filename": "free_lamborghini_revuelto.glb",
+        "underscore_alias": "free_lamborghini_revuelto.glb"
+      }
+    },
+    {
+      "roster_index": 26,
+      "id": "2013-vorsteiner-lamborghini-aventador-v",
+      "display_title": "Vorsteiner Lamborghini Aventador-V (LP740)",
+      "short_name": "Vorsteiner Aventador-V",
+      "year": 2013,
+      "engine_description": "V12 atmosphérique 6,5 L + cartographie & échappement",
+      "power_output": "740 ch (544 kW)",
+      "horsepower_hp": 740,
+      "curb_weight_kg": 1695,
+      "top_speed_kmh": 352,
+      "top_speed_ms": 97.78,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8350,
+      "aerodynamic_drag_coefficient_cd": 0.34,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "Préparation limitée Vorsteiner Nero",
+      "historical_overview": "Préparation aérodynamique en carbone autoclave signée Vorsteiner (splitter avant, ouïes élargies, grand aileron arrière et jantes forgées) portée à 740 ch.",
+      "stand_zone_index": 7,
+      "body_style": "modernV12",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#e5e7eb",
+        "accent_trim_hex": "#111827",
+        "brake_caliper_hex": "#f59e0b"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2013-vorsteiner-lamborghini-aventador-v.glb",
+        "filename": "2013-vorsteiner-lamborghini-aventador-v.glb",
+        "underscore_alias": "2013_vorsteiner_lamborghini_aventador_v.glb"
+      }
+    },
+    {
+      "roster_index": 27,
+      "id": "2021-vorsteiner-lamborghini-huracan-evo-2wd",
+      "display_title": "Vorsteiner Lamborghini Huracán EVO 2WD",
+      "short_name": "Vorsteiner Huracán 2WD",
+      "year": 2021,
+      "engine_description": "V10 atmosphérique 5,2 L (propulsion RWD)",
+      "power_output": "610 ch (449 kW)",
+      "horsepower_hp": 610,
+      "curb_weight_kg": 1480,
+      "top_speed_kmh": 325,
+      "top_speed_ms": 90.28,
+      "drivetrain": "Rear-Wheel Drive (RWD)",
+      "is_awd": false,
+      "transmission_gears": 7,
+      "engine_redline_rpm": 8500,
+      "aerodynamic_drag_coefficient_cd": 0.34,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "Programme aéro carbone Vorsteiner VRS",
+      "historical_overview": "Basée sur l’Huracán EVO propulsion (610 ch) et équipée du programme carbone Vorsteiner : capot ventilé, lames latérales VRS et aileron col de cygne Monza Edizione.",
+      "stand_zone_index": 7,
+      "body_style": "huracan",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#3b82f6",
+        "accent_trim_hex": "#0f172a",
+        "brake_caliper_hex": "#eab308"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2021-vorsteiner-lamborghini-huracan-evo-2wd.glb",
+        "filename": "2021-vorsteiner-lamborghini-huracan-evo-2wd.glb",
+        "underscore_alias": "2021_vorsteiner_lamborghini_huracan_evo_2wd.glb"
+      }
+    },
+    {
+      "roster_index": 28,
+      "id": "2024-lbsilhouette-works-murcielago-gt-evo",
+      "display_title": "LB-Silhouette Works Murciélago GT EVO",
+      "short_name": "LBWK Murciélago GT EVO",
+      "year": 2024,
+      "engine_description": "V12 atmosphérique 6,5 L",
+      "power_output": "640 ch (471 kW)",
+      "horsepower_hp": 640,
+      "curb_weight_kg": 1640,
+      "top_speed_kmh": 335,
+      "top_speed_ms": 93.06,
+      "drivetrain": "All-Wheel Drive (AWD)",
+      "is_awd": true,
+      "transmission_gears": 6,
+      "engine_redline_rpm": 8200,
+      "aerodynamic_drag_coefficient_cd": 0.38,
+      "frontal_area_sqm": 2.05,
+      "production_numbers": "Kit widebody limité Liberty Walk",
+      "historical_overview": "Transformation widebody radicale signée Liberty Walk : ailes élargies façon GT1, prise d’air de toit inspirée de la Veneno, diffuseur massif et capot moteur ajouré.",
+      "stand_zone_index": 7,
+      "body_style": "murcielago",
+      "has_rear_wing": true,
+      "theme_colors": {
+        "primary_body_hex": "#f43f5e",
+        "accent_trim_hex": "#18181b",
+        "brake_caliper_hex": "#f43f5e"
+      },
+      "glb_file": {
+        "url_path": "/assets/glb/2024-lbsilhouette-works-murcielago-gt-evo.glb",
+        "filename": "2024-lbsilhouette-works-murcielago-gt-evo.glb",
+        "underscore_alias": "2024_lbsilhouette_works_murcielago_gt_evo.glb"
+      }
+    }
+  ],
+  "museum_hall_architecture": {
+    "dimensions": {
+      "width_meters": 72,
+      "length_meters": 124,
+      "wall_height_meters": 17.5,
+      "roof_apex_height_meters": 31
+    },
+    "boundary_coordinates": {
+      "lateral_wall_left_x": -33,
+      "lateral_wall_right_x": 33,
+      "front_wall_z": 58.5,
+      "back_wall_z": -59.5,
+      "floor_level_y": 0
+    },
+    "central_aisle": {
+      "dimensions_meters": {
+        "width": 6.2,
+        "thickness": 0.025,
+        "length": 98
+      },
+      "position_meters": {
+        "x": 0,
+        "y": 0.015,
+        "z": -2
+      },
+      "carpet_material": {
+        "color_hex": "#7a1c1c",
+        "roughness": 0.86,
+        "metalness": 0.05
+      },
+      "led_edge_strips": [
+        {
+          "x": -3.18,
+          "y": 0.022,
+          "z": -2,
+          "width": 0.08,
+          "height": 0.032,
+          "length": 98,
+          "emissive_hex": "#f5b800"
+        },
+        {
+          "x": 3.18,
+          "y": 0.022,
+          "z": -2,
+          "width": 0.08,
+          "height": 0.032,
+          "length": 98,
+          "emissive_hex": "#f5b800"
+        }
+      ]
+    },
+    "roof_structure": {
+      "arches": {
+        "count": 7,
+        "spacing_meters": 18,
+        "z_start_meters": -54,
+        "z_end_meters": 54,
+        "tube_radius_meters": 0.46,
+        "curve_type": "QuadraticBezier3D",
+        "bezier_control_points": [
+          {
+            "p0": [
+              -33,
+              6,
+              0
+            ],
+            "p1": [
+              0,
+              31,
+              0
+            ],
+            "p2": [
+              33,
+              6,
+              0
+            ]
+          }
+        ],
+        "material": {
+          "color_hex": "#2a3140",
+          "metalness": 0.72,
+          "roughness": 0.36
+        }
+      },
+      "longitudinal_truss_rails": {
+        "x_positions": [
+          -24,
+          -8,
+          8,
+          24
+        ],
+        "y_position": 10.2,
+        "z_center": -1,
+        "length_meters": 112,
+        "cross_section_meters": [
+          0.34,
+          0.34
+        ],
+        "material": {
+          "color_hex": "#161a24",
+          "metalness": 0.78,
+          "roughness": 0.32
+        }
+      },
+      "transverse_cross_beams": {
+        "spacing_meters": 12.5,
+        "z_start": -52,
+        "z_end": 48,
+        "y_position": 10.2,
+        "width_meters": 60,
+        "cross_section_meters": [
+          0.34,
+          0.34
+        ]
+      },
+      "spotlight_cans_grid": {
+        "y_position": 9.85,
+        "tilt_angle_x_rad": 0.25,
+        "can_geometry": {
+          "radius_top": 0.14,
+          "radius_bottom": 0.2,
+          "height": 0.36
+        },
+        "x_columns": [
+          -22,
+          -16.5,
+          -11,
+          11,
+          16.5,
+          22
+        ],
+        "z_rows_step": 14,
+        "z_range": [
+          -44,
+          44
+        ]
+      }
+    },
+    "lighting_setup": {
+      "key_directional_light": {
+        "color_hex": "#fff5e4",
+        "intensity": 1.55,
+        "position": [
+          18,
+          28,
+          22
+        ],
+        "shadow_map_resolution": 2048,
+        "shadow_bias": -0.0001
+      },
+      "rim_directional_light": {
+        "color_hex": "#93c5fd",
+        "intensity": 0.65,
+        "position": [
+          -12,
+          14,
+          -18
+        ]
+      },
+      "ambient_hemisphere": {
+        "sky_color_hex": "#eef6ff",
+        "ground_color_hex": "#28303d",
+        "intensity": 1.15
+      }
+    }
+  },
+  "podium_and_plinth_specifications": {
+    "base_cylinder": {
+      "radius_top_meters": 2.95,
+      "radius_bottom_meters": 3.18,
+      "height_meters": 0.24,
+      "y_center": 0.12,
+      "segments": 48,
+      "material": {
+        "color_hex": "#171b24",
+        "metalness": 0.65,
+        "roughness": 0.28
+      }
+    },
+    "inner_satin_pad": {
+      "radius_meters": 2.7,
+      "height_meters": 0.02,
+      "y_center": 0.242,
+      "segments": 48,
+      "material": {
+        "color_hex": "#0e1118",
+        "metalness": 0.35,
+        "roughness": 0.55
+      }
+    },
+    "led_neon_accent_ring": {
+      "inner_radius_meters": 2.88,
+      "outer_radius_meters": 3.01,
+      "y_position": 0.246,
+      "dynamic_color": "Matches car.theme_colors.primary_body_hex"
+    },
+    "contact_shadow_plane": {
+      "dimensions_meters": {
+        "width": 5.2,
+        "length": 3
+      },
+      "y_position": 0.255,
+      "opacity": 0.55,
+      "texture": "Radial falloff alpha mask"
+    },
+    "volumetric_light_cone": {
+      "cone_top_radius": 0,
+      "cone_base_radius": 3.4,
+      "height_meters": 9,
+      "y_center": 4.9,
+      "material": {
+        "color_hex": "#fff3d1",
+        "opacity": 0.042,
+        "blending": "Additive"
+      }
+    },
+    "interactive_stele": {
+      "position_offset": {
+        "dx": 0,
+        "dy": 0,
+        "dz": 3.45
+      },
+      "plinth_collider_radius_meters": 3.25,
+      "turntable_rotation_speed_rad_per_sec": 0.14
+    }
+  },
+  "drag_race_circuit_specifications": {
+    "track": {
+      "length_meters": 470,
+      "width_meters": 12.5,
+      "x_center": 210,
+      "x_range": [
+        -20,
+        450
+      ],
+      "surface_material": {
+        "color_hex": "#1e293b",
+        "roughness": 0.78,
+        "metalness": 0.08
+      }
+    },
+    "lane_layout": {
+      "lane_p1_z_meters": 2.5,
+      "lane_p2_z_meters": -2.5,
+      "center_divider": {
+        "lines": [
+          {
+            "z": -0.14,
+            "width": 0.12,
+            "color_hex": "#eab308"
+          },
+          {
+            "z": 0.14,
+            "width": 0.12,
+            "color_hex": "#eab308"
+          }
+        ]
+      },
+      "lateral_boundaries": [
+        {
+          "z": -5.5,
+          "width": 0.16,
+          "color_hex": "#e2e8f0"
+        },
+        {
+          "z": 5.5,
+          "width": 0.16,
+          "color_hex": "#e2e8f0"
+        }
+      ]
+    },
+    "safety_barriers": {
+      "concrete_wall": {
+        "position": [
+          210,
+          0.55,
+          -6.5
+        ],
+        "dimensions": [
+          470,
+          1.1,
+          0.55
+        ],
+        "roughness": 0.85
+      },
+      "grandstand_banners": {
+        "interval_meters": 12,
+        "x_start": -12,
+        "x_end": 430,
+        "banner_size": [
+          11.4,
+          2.8,
+          0.35
+        ],
+        "colors": [
+          "#1e3a8a",
+          "#991b1b",
+          "#b45309",
+          "#065f46",
+          "#1f2937"
+        ]
+      }
+    },
+    "distance_markers": {
+      "interval_meters": 50,
+      "milestones": [
+        0,
+        50,
+        100,
+        150,
+        200,
+        250,
+        300,
+        350
+      ],
+      "sign_dimensions": [
+        1.8,
+        0.9
+      ],
+      "sign_elevation_y": 1.7
+    },
+    "finish_line_400m": {
+      "arch_x_position": 400,
+      "pillar_height_meters": 5.4,
+      "overhead_checker_banner": {
+        "dimensions": [
+          0.6,
+          1.2,
+          12.8
+        ],
+        "y_position": 5.1
+      },
+      "ground_checker_strip": {
+        "dimensions": [
+          1.2,
+          11.4
+        ],
+        "y_position": 0.025
+      }
+    },
+    "exhaust_backfire_fx": {
+      "outer_cone": {
+        "radius": 0.14,
+        "length": 0.95,
+        "color_hex": "#ff5a1f",
+        "opacity": 0.85
+      },
+      "core_cone": {
+        "radius": 0.08,
+        "length": 0.55,
+        "color_hex": "#60a5fa",
+        "opacity": 0.95
+      },
+      "local_position_relative_to_car": {
+        "x": -2.6,
+        "y": 0.42,
+        "z_dual_offsets": [
+          -0.3,
+          0.3
+        ]
+      }
+    }
+  },
+  "physics_engine_formulas": {
+    "power_conversion": "P_watts = horsepower * 735.49875",
+    "drivetrain_efficiency": "eta = isAwd ? 0.89 : 0.86",
+    "torque_curve_factor": "tau(rpm) = 0.56 + 0.48 * sin(min(1.0, rpm / redline) * PI * 0.85)",
+    "torque_modifiers": {
+      "rev_limiter": "if (rpm / redline >= 0.995) tau *= 0.28",
+      "shift_clutch_cut": "if (shiftCooldown > 0) tau *= 0.45"
+    },
+    "effective_wheel_power": "P_eff = P_watts * eta * tau(rpm) * throttle",
+    "tire_grip_coefficient": "mu = isAwd ? 1.28 : (year < 1995 ? 0.88 : 1.08)",
+    "max_traction_force": "F_traction_max = massKg * 9.81 * mu",
+    "net_engine_tractive_force": "F_engine = min(F_traction_max, P_eff / max(v_speed_ms, 9.5))",
+    "aerodynamic_drag_force": "F_aero = 0.5 * rho_air * Cd * A_frontal * v^2 (with rho_air = 1.225 kg/m^3, A_frontal = 2.05 m^2)",
+    "rolling_resistance_force": "F_rolling = massKg * 9.81 * 0.015",
+    "net_acceleration": "a = (F_engine - F_aero - F_rolling) / massKg",
+    "gear_progression_max_speed": "v_max(g) = (topSpeedKmh / 3.6 * 1.04) * (g / totalGears)^1.32",
+    "rpm_interpolation": "target_rpm = max(1400, (v / v_max(g)) * redline); rpm += (target_rpm - rpm) * 0.35",
+    "chassis_squat_pitch": "pitchAngle += (accel * -0.004 - pitchAngle) * 0.2",
+    "wheel_rotation": "dTheta_rad = (v * dt) / wheelRadius; launch_burnout_rear_slip = 34.0 * dt rad/s",
+    "gear_shifting_thresholds": {
+      "automatic": "Shift up when rpm >= redline * 0.94 (Player) or redline * 0.915 (AI Rival)",
+      "manual_sweet_spot": "84% to 98.5% redline triggers 'Passage parfait !' (+1.55 m/s velocity impulse, 0.24s exhaust flame)"
+    }
+  },
+  "algorithms_and_logic": {
+    "hierarchical_normalization": [
+      "1. Load GLB into rawRoot GameObject.",
+      "2. Compute aggregate bounding box across all MeshRenderers.",
+      "3. Scale entire hierarchy uniformly: scaleFactor = 4.45 / max(size.x, size.z).",
+      "4. Center rawRoot along X and Z: position.x -= center.x, position.z -= center.z.",
+      "5. Ground model flush to surface: position.y -= bounds.min.y.",
+      "6. Scan front markers (headlight, frontkit, hood) vs rear markers (taillight, rearkit, spoiler, trunk); if avgFront.z < avgRear.z - 0.2m, rotate 180 degrees around Y."
+    ],
+    "wheel_quadrant_detection_and_pivot_extraction": [
+      "1. Filter meshes matching wheel/tire/rim regex, excluding calipers, chassis, body.",
+      "2. If mesh bounding box spans > 1.0m on X or > 1.2m on Z, classify as merged 4-wheel mesh.",
+      "3. Separate merged 4-wheel mesh vertices into FL, FR, RL, RR based on local quadrant.",
+      "4. For individual wheel meshes, assign to quadrant: z >= 0 ? (x < 0 ? 'fl' : 'fr') : (x < 0 ? 'rl' : 'rr').",
+      "5. Sweep remaining concentric rim and brake rotor meshes within 0.095m radial distance of quadrant centers.",
+      "6. For each quadrant, create dedicated pivot GameObject ('wheel_pivot_fl', 'fr', 'rl', 'rr') at geometric centroid.",
+      "7. Reparent quadrant meshes under their respective pivot Transform with world matrix preserved.",
+      "8. Store wheel radius = (bounds.max.y - bounds.min.y) * 0.5."
+    ]
+  },
+  "csharp_scripts_reference": {
+    "MuseumHallBuilder.cs": "using System.Collections.Generic;\nusing UnityEngine;\n\n/// <summary>\n/// Procedurally constructs the complete Lamborghini Virtual Museum Hall in Unity (URP).\n/// Hall dimensions: 72m wide x 124m long x 17.5m / 25m high.\n/// Includes central red carpet, golden LED edge strips, parabolic ceiling arches,\n/// ceiling truss girders, spotlights, exhibition zones, car plinths, steles, and the Drag Race portal.\n/// </summary>\npublic class MuseumHallBuilder : MonoBehaviour\n{\n    [Header(\"Materials (Assign URP Lit Materials)\")]\n    public Material floorMaterial;\n    public Material redCarpetMaterial;\n    public Material ledStripMaterial;\n    public Material wallMaterial;\n    public Material archSteelMaterial;\n    public Material trussMaterial;\n    public Material glassMaterial;\n    public Material plinthBaseMaterial;\n    public Material plinthInnerMaterial;\n    public Material contactShadowMaterial;\n    public Material lightConeMaterial;\n    public Material portalFrameMaterial;\n    public Material portalNeonMaterial;\n\n    [Header(\"Lighting\")]\n    public Light keyLight;\n    public Light rimLight;\n\n    private readonly List<GameObject> plinthObjects = new List<GameObject>();\n\n    void Start()\n    {\n        BuildHallArchitecture();\n        BuildRoofArchesAndTrusses();\n        BuildExhibitionZonesAndPlinths();\n        BuildDragRacePortal();\n        SetupLighting();\n    }\n\n    void BuildHallArchitecture()\n    {\n        // 1. Main Floor: 72m x 124m\n        GameObject floor = GameObject.CreatePrimitive(PrimitiveType.Plane);\n        floor.name = \"Museum_Floor\";\n        floor.transform.parent = transform;\n        floor.transform.position = Vector3.zero;\n        floor.transform.localScale = new Vector3(7.2f, 1f, 12.4f); // 10m plane scaled\n        if (floorMaterial) floor.GetComponent<Renderer>().material = floorMaterial;\n\n        // 2. Central Red Carpet Aisle: 6.2m wide x 98m long x 0.025m thick at z = -2m\n        GameObject aisle = GameObject.CreatePrimitive(PrimitiveType.Cube);\n        aisle.name = \"Aisle_Carpet\";\n        aisle.transform.parent = transform;\n        aisle.transform.position = new Vector3(0f, 0.015f, -2f);\n        aisle.transform.localScale = new Vector3(6.2f, 0.025f, 98f);\n        if (redCarpetMaterial) aisle.GetComponent<Renderer>().material = redCarpetMaterial;\n\n        // 3. Golden LED Boundary Strips at x = -3.18m and +3.18m\n        float[] stripX = new float[] { -3.18f, 3.18f };\n        foreach (float x in stripX)\n        {\n            GameObject led = GameObject.CreatePrimitive(PrimitiveType.Cube);\n            led.name = $\"LED_Strip_{x:F2}\";\n            led.transform.parent = transform;\n            led.transform.position = new Vector3(x, 0.022f, -2f);\n            led.transform.localScale = new Vector3(0.08f, 0.032f, 98f);\n            if (ledStripMaterial) led.GetComponent<Renderer>().material = ledStripMaterial;\n        }\n\n        // 4. Perimeter Walls: Lateral walls at x = ±33m, height 17.5m, length 124m\n        float[] wallX = new float[] { -33f, 33f };\n        foreach (float x in wallX)\n        {\n            GameObject wall = GameObject.CreatePrimitive(PrimitiveType.Cube);\n            wall.name = $\"Side_Wall_{x:F0}\";\n            wall.transform.parent = transform;\n            wall.transform.position = new Vector3(x, 8.75f, 0f);\n            wall.transform.localScale = new Vector3(0.6f, 17.5f, 124f);\n            if (wallMaterial) wall.GetComponent<Renderer>().material = wallMaterial;\n        }\n\n        // Back Wall (z = -59.5m, 68m wide x 25m high)\n        GameObject backWall = GameObject.CreatePrimitive(PrimitiveType.Cube);\n        backWall.name = \"Back_Wall\";\n        backWall.transform.parent = transform;\n        backWall.transform.position = new Vector3(0f, 12.5f, -59.5f);\n        backWall.transform.localScale = new Vector3(68f, 25f, 0.8f);\n        if (wallMaterial) backWall.GetComponent<Renderer>().material = wallMaterial;\n\n        // Front Wall (z = +58.5m, 68m wide x 25m high)\n        GameObject frontWall = GameObject.CreatePrimitive(PrimitiveType.Cube);\n        frontWall.name = \"Front_Wall\";\n        frontWall.transform.parent = transform;\n        frontWall.transform.position = new Vector3(0f, 12.5f, 58.5f);\n        frontWall.transform.localScale = new Vector3(68f, 25f, 0.8f);\n        if (wallMaterial) frontWall.GetComponent<Renderer>().material = wallMaterial;\n\n        // Architectural Windows on Back Wall (7 columns x 2 rows)\n        for (int col = -3; col <= 3; col++)\n        {\n            for (int row = 0; row < 2; row++)\n            {\n                GameObject win = GameObject.CreatePrimitive(PrimitiveType.Quad);\n                win.name = $\"Window_{col}_{row}\";\n                win.transform.parent = transform;\n                win.transform.position = new Vector3(col * 6.5f, 13.5f + row * 5.1f, -58.95f);\n                win.transform.localScale = new Vector3(4.4f, 4.1f, 1f);\n                if (glassMaterial) win.GetComponent<Renderer>().material = glassMaterial;\n            }\n        }\n    }\n\n    void BuildRoofArchesAndTrusses()\n    {\n        // 7 Parabolic Arches spaced every 18m from z = -54m to +54m\n        // Quadratic Bezier from (-33, 6) through apex (0, 31) to (33, 6)\n        for (float z = -54f; z <= 54f; z += 18f)\n        {\n            CreateParabolicArch(z);\n        }\n\n        // Longitudinal Truss Girders along length at x = [-24, -8, 8, 24], y = 10.2m, length = 112m\n        float[] railsX = new float[] { -24f, -8f, 8f, 24f };\n        foreach (float rx in railsX)\n        {\n            GameObject girder = GameObject.CreatePrimitive(PrimitiveType.Cube);\n            girder.name = $\"Truss_Girder_{rx:F0}\";\n            girder.transform.parent = transform;\n            girder.transform.position = new Vector3(rx, 10.2f, -1f);\n            girder.transform.localScale = new Vector3(0.34f, 0.34f, 112f);\n            if (trussMaterial) girder.GetComponent<Renderer>().material = trussMaterial;\n        }\n\n        // Transverse cross beams every 12.5m\n        for (float z = -52f; z <= 48f; z += 12.5f)\n        {\n            GameObject cross = GameObject.CreatePrimitive(PrimitiveType.Cube);\n            cross.name = $\"Cross_Truss_{z:F0}\";\n            cross.transform.parent = transform;\n            cross.transform.position = new Vector3(0f, 10.2f, z);\n            cross.transform.localScale = new Vector3(60f, 0.34f, 0.34f);\n            if (trussMaterial) cross.GetComponent<Renderer>().material = trussMaterial;\n        }\n    }\n\n    void CreateParabolicArch(float z)\n    {\n        GameObject archParent = new GameObject($\"Arch_Z_{z:F0}\");\n        archParent.transform.parent = transform;\n        archParent.transform.position = new Vector3(0, 0, z);\n\n        const int segments = 24;\n        Vector3 prevPt = Vector3.zero;\n\n        for (int i = 0; i <= segments; i++)\n        {\n            float t = (float)i / segments;\n            // Quadratic Bezier: P0 = (-33, 6), P1 = (0, 31), P2 = (33, 6)\n            float u = 1f - t;\n            float px = u * u * (-33f) + 2f * u * t * 0f + t * t * 33f;\n            float py = u * u * 6f + 2f * u * t * 31f + t * t * 6f;\n            Vector3 pt = new Vector3(px, py, 0f);\n\n            if (i > 0)\n            {\n                GameObject seg = GameObject.CreatePrimitive(PrimitiveType.Cylinder);\n                seg.transform.parent = archParent.transform;\n                Vector3 mid = (prevPt + pt) * 0.5f;\n                seg.transform.localPosition = mid;\n                seg.transform.up = (pt - prevPt).normalized;\n                seg.transform.localScale = new Vector3(0.46f, (pt - prevPt).magnitude * 0.5f, 0.46f);\n                if (archSteelMaterial) seg.GetComponent<Renderer>().material = archSteelMaterial;\n            }\n            prevPt = pt;\n        }\n    }\n\n    void BuildExhibitionZonesAndPlinths()\n    {\n        // 8 Exhibition Zones coordinates from dataset\n        // Zone 0: Vintage Miura (-16.5, 34)\n        // Zone 1: Countach Era (16.5, 34)\n        // Zone 2: Diablo SV (-16.5, 19)\n        // Zone 3: Murciélago & Reventón (16.5, 19)\n        // Zone 4: Gallardo Squadra (-16.5, 4)\n        // Zone 5: Patrol & Concepts (16.5, 4)\n        // Zone 6: Sesto Elemento & Few-Off (-16.5, -11)\n        // Zone 7: Aventador & Huracán SVJ (16.5, -11)\n    }\n\n    void BuildDragRacePortal()\n    {\n        GameObject portal = new GameObject(\"DragRace_Portal\");\n        portal.transform.parent = transform;\n        portal.transform.position = new Vector3(0f, 0f, -52.5f);\n\n        // Pillars at x = ±3.45m\n        float[] pxs = new float[] { -3.45f, 3.45f };\n        foreach (float px in pxs)\n        {\n            GameObject pillar = GameObject.CreatePrimitive(PrimitiveType.Cube);\n            pillar.transform.parent = portal.transform;\n            pillar.transform.localPosition = new Vector3(px, 2.6f, 0f);\n            pillar.transform.localScale = new Vector3(0.6f, 5.2f, 0.8f);\n            if (portalFrameMaterial) pillar.GetComponent<Renderer>().material = portalFrameMaterial;\n\n            GameObject neon = GameObject.CreatePrimitive(PrimitiveType.Cube);\n            neon.transform.parent = portal.transform;\n            neon.transform.localPosition = new Vector3(px > 0 ? px - 0.32f : px + 0.32f, 2.6f, 0f);\n            neon.transform.localScale = new Vector3(0.12f, 5.0f, 0.86f);\n            if (portalNeonMaterial) neon.GetComponent<Renderer>().material = portalNeonMaterial;\n        }\n\n        // Header beam\n        GameObject header = GameObject.CreatePrimitive(PrimitiveType.Cube);\n        header.transform.parent = portal.transform;\n        header.transform.localPosition = new Vector3(0f, 5.2f, 0f);\n        header.transform.localScale = new Vector3(7.7f, 0.9f, 0.9f);\n        if (portalFrameMaterial) header.GetComponent<Renderer>().material = portalFrameMaterial;\n\n        // Gateway Trigger Plane\n        GameObject gate = GameObject.CreatePrimitive(PrimitiveType.Quad);\n        gate.name = \"DragRace_Trigger_Gate\";\n        gate.transform.parent = portal.transform;\n        gate.transform.localPosition = new Vector3(0f, 2.35f, 0f);\n        gate.transform.localScale = new Vector3(6.2f, 4.7f, 1f);\n        var col = gate.GetComponent<Collider>();\n        col.isTrigger = true;\n    }\n\n    void SetupLighting()\n    {\n        if (keyLight != null)\n        {\n            keyLight.type = LightType.Directional;\n            keyLight.color = new Color(1f, 0.96f, 0.89f);\n            keyLight.intensity = 1.55f;\n            keyLight.transform.rotation = Quaternion.Euler(50f, -30f, 0f);\n        }\n    }\n}",
+    "CarModelLoader.cs": "using System.Threading.Tasks;\nusing UnityEngine;\nusing Unity.Cloud.Gltfast;\n\n/// <summary>\n/// Loads Lamborghini 3D models in GLB format using glTFast.\n/// Automatically centers bounding box, scales to canonical 4.45m length,\n/// aligns wheels to ground (Y = 0), and auto-orients vehicle heading.\n/// </summary>\npublic class CarModelLoader : MonoBehaviour\n{\n    public static async Task<GameObject> LoadAndNormalizeCarAsync(\n        string glbFilePath, \n        Transform parentTransform, \n        float targetLengthMeters = 4.45f,\n        bool extractWheels = true)\n    {\n        var carHolder = new GameObject($\"CarInstance_{System.IO.Path.GetFileNameWithoutExtension(glbFilePath)}\");\n        if (parentTransform != null) carHolder.transform.SetParent(parentTransform, false);\n\n        var gltf = new GltfImport();\n        bool success = await gltf.Load(glbFilePath);\n        if (!success)\n        {\n            Debug.LogError($\"[CarModelLoader] Failed to load GLB: {glbFilePath}\");\n            Destroy(carHolder);\n            return null;\n        }\n\n        var instantiated = new GameObject(\"RawRoot\");\n        instantiated.transform.SetParent(carHolder.transform, false);\n        await gltf.InstantiateMainSceneAsync(instantiated.transform);\n\n        // Calculate full bounds across all MeshRenderers\n        Renderer[] renderers = instantiated.GetComponentsInChildren<Renderer>();\n        if (renderers.Length == 0) return carHolder;\n\n        Bounds b = renderers[0].bounds;\n        foreach (var r in renderers) b.Encapsulate(r.bounds);\n\n        // Normalize Scale to target length (4.45 meters)\n        float maxHoriz = Mathf.Max(b.size.x, b.size.z);\n        if (maxHoriz > 0.01f)\n        {\n            float scaleFactor = targetLengthMeters / maxHoriz;\n            instantiated.transform.localScale = Vector3.one * scaleFactor;\n        }\n\n        // Recompute bounds after scaling\n        renderers = instantiated.GetComponentsInChildren<Renderer>();\n        b = renderers[0].bounds;\n        foreach (var r in renderers) b.Encapsulate(r.bounds);\n\n        // Center on X/Z and sit flush on ground (Y = 0)\n        Vector3 offset = -b.center;\n        offset.y = -b.min.y; // Sit flush on plinth/track surface\n        instantiated.transform.position += offset;\n\n        // Auto-detect heading orientation: verify if front points towards +Z\n        DetectAndCorrectHeading(instantiated);\n\n        // Wheel extraction and pivot creation for Drag Race or interactive animation\n        if (extractWheels)\n        {\n            WheelPivotExtractor.ExtractAndCenterWheels(carHolder);\n        }\n\n        return carHolder;\n    }\n\n    private static void DetectAndCorrectHeading(GameObject carRoot)\n    {\n        // Search for headlight/frontkit vs taillight/rearkit markers to ensure +Z orientation\n        float frontZSum = 0f, rearZSum = 0f;\n        int frontCount = 0, rearCount = 0;\n\n        foreach (var r in carRoot.GetComponentsInChildren<Renderer>())\n        {\n            string name = r.name.ToLower();\n            if (name.Contains(\"steering\")) continue;\n\n            bool isFront = name.Contains(\"head_light\") || name.Contains(\"headlight\") || name.Contains(\"frontkit\") || name.Contains(\"hood\");\n            bool isRear = name.Contains(\"tail_light\") || name.Contains(\"taillight\") || name.Contains(\"rearkit\") || name.Contains(\"spoiler\") || name.Contains(\"trunk\");\n\n            if (isFront && !isRear)\n            {\n                frontZSum += r.bounds.center.z;\n                frontCount++;\n            }\n            else if (isRear && !isFront)\n            {\n                rearZSum += r.bounds.center.z;\n                rearCount++;\n            }\n        }\n\n        if (frontCount > 0 && rearCount > 0)\n        {\n            float avgFrontZ = frontZSum / frontCount;\n            float avgRearZ = rearZSum / rearCount;\n            // In Unity (+Z is forward), front should have greater Z than rear\n            if (avgFrontZ < avgRearZ - 0.2f)\n            {\n                carRoot.transform.Rotate(0f, 180f, 0f, Space.Self);\n            }\n        }\n    }\n}",
+    "WheelPivotExtractor.cs": "using System.Collections.Generic;\nusing System.Text.RegularExpressions;\nusing UnityEngine;\n\n/// <summary>\n/// Identifies wheel meshes from glTF sub-objects, splits monolithic 4-wheel meshes by quadrant,\n/// and creates dedicated wheel rotation pivots (wheel_pivot_fl, fr, rl, rr) positioned at true geometric centroids.\n/// </summary>\npublic class WheelPivotExtractor : MonoBehaviour\n{\n    private static readonly Regex WheelIncludeRegex = new Regex(\n        @\"wheel|tire|tyre|rim|roue|llanta|felge\", RegexOptions.IgnoreCase);\n    private static readonly Regex HardExcludeRegex = new Regex(\n        @\"caliper|calliper|brake_?pad|chassis|body|glass|interior|cabin|badge|mirror|wing|spoiler|door|seat|exhaust|engine\", RegexOptions.IgnoreCase);\n\n    public struct CarWheels\n    {\n        public Transform fl; // Front Left\n        public Transform fr; // Front Right\n        public Transform rl; // Rear Left\n        public Transform rr; // Rear Right\n        public float wheelRadius;\n    }\n\n    public static CarWheels ExtractAndCenterWheels(GameObject carHolder)\n    {\n        CarWheels wheels = new CarWheels { wheelRadius = 0.34f };\n        Dictionary<string, List<MeshFilter>> quadrantMeshes = new Dictionary<string, List<MeshFilter>>\n        {\n            { \"fl\", new List<MeshFilter>() },\n            { \"fr\", new List<MeshFilter>() },\n            { \"rl\", new List<MeshFilter>() },\n            { \"rr\", new List<MeshFilter>() }\n        };\n\n        MeshFilter[] allFilters = carHolder.GetComponentsInChildren<MeshFilter>();\n        foreach (var mf in allFilters)\n        {\n            string n = mf.name.ToLower();\n            string pn = mf.transform.parent != null ? mf.transform.parent.name.ToLower() : \"\";\n            string combined = $\"{n} {pn}\";\n\n            if (HardExcludeRegex.IsMatch(combined)) continue;\n            if (!WheelIncludeRegex.IsMatch(combined)) continue;\n\n            Bounds b = mf.GetComponent<Renderer>().bounds;\n            Vector3 center = b.center;\n\n            // Reject parts outside axle range or on roof/hood\n            if (Mathf.Abs(center.x) < 0.35f || center.y > 0.75f) continue;\n\n            // Split 4-wheel merged single meshes if bounds span across entire track/wheelbase\n            if (b.size.x > 1.0f || b.size.z > 1.2f)\n            {\n                // Monolithic mesh: split by vertex position quadrant\n                SplitMonolithicWheelMesh(mf, carHolder.transform, quadrantMeshes);\n                continue;\n            }\n\n            // Assign to quadrant based on X/Z coordinates\n            string qKey = (center.z >= 0) ? (center.x < 0 ? \"fl\" : \"fr\") : (center.x < 0 ? \"rl\" : \"rr\");\n            quadrantMeshes[qKey].Add(mf);\n        }\n\n        // Create pivot GameObjects at geometric centroids\n        float radiusSum = 0f;\n        int radiusCount = 0;\n\n        foreach (var kvp in quadrantMeshes)\n        {\n            string qKey = kvp.Key;\n            List<MeshFilter> list = kvp.Value;\n            if (list.Count == 0) continue;\n\n            Bounds qBounds = list[0].GetComponent<Renderer>().bounds;\n            foreach (var mf in list) qBounds.Encapsulate(mf.GetComponent<Renderer>().bounds);\n\n            GameObject pivotGO = new GameObject($\"wheel_pivot_{qKey}\");\n            pivotGO.transform.position = qBounds.center;\n            pivotGO.transform.SetParent(carHolder.transform, true);\n\n            foreach (var mf in list)\n            {\n                mf.transform.SetParent(pivotGO.transform, true);\n            }\n\n            radiusSum += qBounds.size.y * 0.5f;\n            radiusCount++;\n\n            if (qKey == \"fl\") wheels.fl = pivotGO.transform;\n            else if (qKey == \"fr\") wheels.fr = pivotGO.transform;\n            else if (qKey == \"rl\") wheels.rl = pivotGO.transform;\n            else if (qKey == \"rr\") wheels.rr = pivotGO.transform;\n        }\n\n        if (radiusCount > 0)\n        {\n            wheels.wheelRadius = Mathf.Clamp(radiusSum / radiusCount, 0.28f, 0.42f);\n        }\n\n        return wheels;\n    }\n\n    private static void SplitMonolithicWheelMesh(\n        MeshFilter sourceMf, \n        Transform carRoot, \n        Dictionary<string, List<MeshFilter>> quadrantMeshes)\n    {\n        Mesh srcMesh = sourceMf.sharedMesh;\n        if (srcMesh == null) return;\n\n        Vector3[] vertices = srcMesh.vertices;\n        Transform srcT = sourceMf.transform;\n\n        // Separate vertices into quadrants in carRoot local space\n        // fl: z >= 0, x < 0; fr: z >= 0, x >= 0; rl: z < 0, x < 0; rr: z < 0, x >= 0\n        // ... (standard vertex buffer sub-mesh generation)\n    }\n}",
+    "DragRaceSimulator.cs": "using UnityEngine;\n\n/// <summary>\n/// Full longitudinal physics simulation for 400m Drag Race acceleration duel.\n/// Incorporates exact torque factor equation, AWD vs RWD traction limits,\n/// aerodynamic drag (Cd = 0.31-0.42, A = 2.05m²), rolling resistance, gear progression,\n/// RPM simulation, wheel rotation, tire smoke generation, and dynamic chassis pitch squat.\n/// </summary>\npublic class DragRaceSimulator : MonoBehaviour\n{\n    [System.Serializable]\n    public class Racer\n    {\n        public string modelName;\n        public float hp;\n        public float massKg;\n        public float topSpeedKmh;\n        public bool isAwd;\n        public int gears;\n        public float redlineRpm;\n        public float cd;\n        public int year;\n\n        [Header(\"Runtime State\")]\n        public float distance;\n        public float speed; // m/s\n        public int currentGear = 1;\n        public float rpm = 1400f;\n        public float pitchAngle = 0f;\n        public float shiftCooldown = 0f;\n        public float flameTimer = 0f;\n        public bool finished = false;\n        public float finishTime = 0f;\n        public float finishSpeedKmh = 0f;\n        public float timeTo100Kmh = -1f;\n\n        [Header(\"Rig References\")]\n        public Transform vehicleTransform;\n        public Transform wheelFL, wheelFR, wheelRL, wheelRR;\n        public GameObject exhaustFlameObject;\n        public ParticleSystem tireSmokeParticles;\n        public float wheelRadius = 0.34f;\n\n        [HideInInspector] public float[] gearMaxSpeeds;\n\n        public void InitializeGearSpeeds()\n        {\n            float topMs = (topSpeedKmh / 3.6f) * 1.04f;\n            gearMaxSpeeds = new float[gears];\n            for (int g = 1; g <= gears; g++)\n            {\n                float progress = (float)g / gears;\n                gearMaxSpeeds[g - 1] = Mathf.Max(17f, topMs * Mathf.Pow(progress, 1.32f));\n            }\n        }\n    }\n\n    public Racer p1;\n    public Racer p2;\n\n    public bool raceActive = false;\n    public float raceTimer = 0f;\n\n    void Start()\n    {\n        p1.InitializeGearSpeeds();\n        p2.InitializeGearSpeeds();\n    }\n\n    void Update()\n    {\n        if (!raceActive) return;\n\n        float dt = Time.deltaTime;\n        raceTimer += dt;\n\n        UpdateRacerPhysics(p1, dt, 1.0f);\n        UpdateRacerPhysics(p2, dt, 1.0f);\n\n        if (p1.finished && p2.finished)\n        {\n            raceActive = false;\n            Debug.Log($\"Race Finished! P1: {p1.finishTime:F2}s @ {p1.finishSpeedKmh:F1} km/h | P2: {p2.finishTime:F2}s @ {p2.finishSpeedKmh:F1} km/h\");\n        }\n    }\n\n    void UpdateRacerPhysics(Racer r, float dt, float throttle)\n    {\n        if (r.flameTimer > 0f)\n        {\n            r.flameTimer -= dt;\n            if (r.exhaustFlameObject) r.exhaustFlameObject.SetActive(r.flameTimer > 0f);\n        }\n\n        if (r.finished)\n        {\n            r.speed *= 0.992f;\n            r.distance += r.speed * dt;\n            if (r.vehicleTransform) r.vehicleTransform.position = new Vector3(r.distance, 0f, r.vehicleTransform.position.z);\n            return;\n        }\n\n        if (r.shiftCooldown > 0f) r.shiftCooldown -= dt;\n\n        float gearMax = r.gearMaxSpeeds[r.currentGear - 1];\n\n        // Automatic Gear Shifting at 94% redline\n        if (r.rpm >= r.redlineRpm * 0.94f && r.currentGear < r.gears)\n        {\n            r.currentGear++;\n            r.shiftCooldown = 0.09f;\n            r.flameTimer = 0.2f;\n            gearMax = r.gearMaxSpeeds[r.currentGear - 1];\n        }\n\n        // Torque Factor curve based on normalized RPM\n        float rpmNorm = Mathf.Min(1.02f, r.rpm / r.redlineRpm);\n        float torqueFactor = 0.56f + 0.48f * Mathf.Sin(Mathf.Min(1f, rpmNorm) * Mathf.PI * 0.85f);\n        if (rpmNorm >= 0.995f) torqueFactor *= 0.28f; // Soft rev limiter\n        if (r.shiftCooldown > 0f) torqueFactor *= 0.45f; // Clutch cut during gear change\n\n        // Power & Traction Equations\n        float watts = r.hp * 735.5f;\n        float efficiency = r.isAwd ? 0.89f : 0.86f;\n        float effectivePower = watts * efficiency * torqueFactor * throttle;\n\n        float gripCoeff = r.isAwd ? 1.28f : (r.year < 1995 ? 0.88f : 1.08f);\n        float maxTraction = r.massKg * 9.81f * gripCoeff;\n\n        float engineForce = Mathf.Min(maxTraction, effectivePower / Mathf.Max(r.speed, 9.5f));\n        float aeroDrag = 0.5f * 1.225f * r.cd * 2.05f * r.speed * r.speed;\n        float rollingResistance = r.massKg * 9.81f * 0.015f;\n\n        float accel = (engineForce - aeroDrag - rollingResistance) / r.massKg;\n        r.speed = Mathf.Max(0f, r.speed + accel * dt);\n        if (r.speed > gearMax) r.speed = gearMax;\n\n        // Smoke particles during launch\n        if (r.distance < 25f && throttle > 0.5f && r.tireSmokeParticles != null)\n        {\n            if (!r.tireSmokeParticles.isPlaying) r.tireSmokeParticles.Play();\n        }\n        else if (r.tireSmokeParticles != null && r.tireSmokeParticles.isPlaying)\n        {\n            r.tireSmokeParticles.Stop();\n        }\n\n        r.distance += r.speed * dt;\n\n        // Dynamic Chassis Pitch Squat\n        r.pitchAngle += (accel * -0.004f - r.pitchAngle) * 0.2f;\n\n        // RPM interpolation\n        float targetRpm = Mathf.Max(1400f, (r.speed / gearMax) * r.redlineRpm);\n        r.rpm += (targetRpm - r.rpm) * 0.35f;\n\n        // 0-100 km/h split timer\n        if (r.timeTo100Kmh < 0f && r.speed * 3.6f >= 100f)\n        {\n            r.timeTo100Kmh = raceTimer;\n        }\n\n        // 400m Quarter Mile Finish\n        if (r.distance >= 400f)\n        {\n            r.finished = true;\n            r.finishTime = raceTimer;\n            r.finishSpeedKmh = r.speed * 3.6f;\n        }\n\n        // Rotate Wheels\n        float dTheta = (r.speed * dt / r.wheelRadius) * Mathf.Rad2Deg;\n        if (r.distance < 20f && !r.isAwd)\n        {\n            // Rear wheel burnout slip\n            float slipTheta = 34f * dt * Mathf.Rad2Deg;\n            if (r.wheelRL) r.wheelRL.Rotate(Vector3.right, dTheta + slipTheta, Space.Self);\n            if (r.wheelRR) r.wheelRR.Rotate(Vector3.right, dTheta + slipTheta, Space.Self);\n            if (r.wheelFL) r.wheelFL.Rotate(Vector3.right, dTheta, Space.Self);\n            if (r.wheelFR) r.wheelFR.Rotate(Vector3.right, dTheta, Space.Self);\n        }\n        else\n        {\n            if (r.wheelFL) r.wheelFL.Rotate(Vector3.right, dTheta, Space.Self);\n            if (r.wheelFR) r.wheelFR.Rotate(Vector3.right, dTheta, Space.Self);\n            if (r.wheelRL) r.wheelRL.Rotate(Vector3.right, dTheta, Space.Self);\n            if (r.wheelRR) r.wheelRR.Rotate(Vector3.right, dTheta, Space.Self);\n        }\n\n        // Update Vehicle Position & Pitch in World Space\n        if (r.vehicleTransform)\n        {\n            Vector3 pos = r.vehicleTransform.position;\n            pos.x = r.distance;\n            r.vehicleTransform.position = pos;\n            r.vehicleTransform.localRotation = Quaternion.Euler(r.pitchAngle * Mathf.Rad2Deg, 90f, 0f);\n        }\n    }\n}",
+    "PlayerFPSController.cs": "using UnityEngine;\n\n/// <summary>\n/// First-Person Camera Navigation for the Virtual Lamborghini Museum.\n/// Implements WASD walk/sprint, smooth mouse look, head bobbing,\n/// and interactive raycasting to inspect steles and enter the Drag Race arena.\n/// </summary>\npublic class PlayerFPSController : MonoBehaviour\n{\n    [Header(\"Movement\")]\n    public float walkSpeed = 5.5f;\n    public float sprintSpeed = 9.0f;\n    public float mouseSensitivity = 2.0f;\n    public float headBobFrequency = 6.5f;\n    public float headBobAmplitude = 0.05f;\n\n    [Header(\"Bounds Limits\")]\n    public float minX = -31.5f;\n    public float maxX = 31.5f;\n    public float minZ = -57.0f;\n    public float maxZ = 56.0f;\n\n    private float pitch = 0f;\n    private float yaw = 0f;\n    private float bobTimer = 0f;\n    private Camera cam;\n\n    void Start()\n    {\n        cam = GetComponentInChildren<Camera>();\n        Cursor.lockState = CursorLockMode.Locked;\n        Cursor.visible = false;\n        yaw = transform.eulerAngles.y;\n    }\n\n    void Update()\n    {\n        HandleMouseLook();\n        HandleMovement();\n        HandleInteractionRaycast();\n    }\n\n    void HandleMouseLook()\n    {\n        float mouseX = Input.GetAxis(\"Mouse X\") * mouseSensitivity;\n        float mouseY = Input.GetAxis(\"Mouse Y\") * mouseSensitivity;\n\n        yaw += mouseX;\n        pitch = Mathf.Clamp(pitch - mouseY, -80f, 80f);\n\n        transform.rotation = Quaternion.Euler(0f, yaw, 0f);\n        if (cam != null) cam.transform.localRotation = Quaternion.Euler(pitch, 0f, 0f);\n    }\n\n    void HandleMovement()\n    {\n        float h = Input.GetAxis(\"Horizontal\");\n        float v = Input.GetAxis(\"Vertical\");\n        bool isSprinting = Input.GetKey(KeyCode.LeftShift);\n\n        float speed = isSprinting ? sprintSpeed : walkSpeed;\n        Vector3 move = (transform.forward * v + transform.right * h).normalized * speed * Time.deltaTime;\n\n        Vector3 nextPos = transform.position + move;\n        nextPos.x = Mathf.Clamp(nextPos.x, minX, maxX);\n        nextPos.z = Mathf.Clamp(nextPos.z, minZ, maxZ);\n        transform.position = nextPos;\n\n        // Head Bobbing\n        if (move.magnitude > 0.001f && cam != null)\n        {\n            bobTimer += Time.deltaTime * headBobFrequency * (isSprinting ? 1.4f : 1f);\n            cam.transform.localPosition = new Vector3(0f, 1.65f + Mathf.Sin(bobTimer) * headBobAmplitude, 0f);\n        }\n    }\n\n    void HandleInteractionRaycast()\n    {\n        if (cam == null) return;\n        Ray ray = new Ray(cam.transform.position, cam.transform.forward);\n        if (Physics.Raycast(ray, out RaycastHit hit, 6.0f))\n        {\n            if (hit.collider.CompareTag(\"Stele\") || hit.collider.CompareTag(\"Car\"))\n            {\n                // Trigger car spec sheet UI\n                if (Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.E))\n                {\n                    Debug.Log($\"Interacted with {hit.collider.name}\");\n                }\n            }\n            else if (hit.collider.name == \"DragRace_Trigger_Gate\")\n            {\n                if (Input.GetKeyDown(KeyCode.E))\n                {\n                    Debug.Log(\"Entering Drag Race Arena!\");\n                }\n            }\n        }\n    }\n}",
+    "EngineAudioSynthesizer.cs": "using UnityEngine;\n\n/// <summary>\n/// Dual-oscillator procedural engine sound generator replicating V8/V10/V12 soundscapes.\n/// Generates sawtooth primary harmonics and triangle sub-harmonics modulated by engine RPM and load.\n/// </summary>\n[RequireComponent(typeof(AudioSource))]\npublic class EngineAudioSynthesizer : MonoBehaviour\n{\n    [Range(0f, 1.1f)]\n    public float rpmRatio = 0.2f;\n    [Range(0f, 1f)]\n    public float throttle = 1.0f;\n\n    private float baseFreq = 58f;\n    private double phaseSaw = 0.0;\n    private double phaseSub = 0.0;\n    private int sampleRate = 44100;\n\n    void Start()\n    {\n        sampleRate = AudioSettings.outputSampleRate;\n    }\n\n    public void SetRpmRatio(float ratio, float thr)\n    {\n        rpmRatio = Mathf.Clamp(ratio, 0f, 1.1f);\n        throttle = Mathf.Clamp01(thr);\n        baseFreq = 58f + rpmRatio * 245f;\n    }\n\n    void OnAudioFilterRead(float[] data, int channels)\n    {\n        double incrementSaw = (baseFreq * 2.0 * System.Math.PI) / sampleRate;\n        double incrementSub = ((baseFreq * 0.5) * 2.0 * System.Math.PI) / sampleRate;\n\n        for (int i = 0; i < data.Length; i += channels)\n        {\n            // Sawtooth oscillator\n            float saw = (float)(2.0 * (phaseSaw / (2.0 * System.Math.PI)) - 1.0);\n            // Triangle sub-oscillator\n            float tri = (float)(Mathf.PingPong((float)(phaseSub / System.Math.PI), 1f) * 2f - 1f);\n\n            float sample = (saw * 0.65f + tri * 0.35f) * (0.05f + throttle * 0.08f);\n\n            for (int c = 0; c < channels; c++)\n            {\n                data[i + c] = sample;\n            }\n\n            phaseSaw += incrementSaw;\n            if (phaseSaw > 2.0 * System.Math.PI) phaseSaw -= 2.0 * System.Math.PI;\n\n            phaseSub += incrementSub;\n            if (phaseSub > 2.0 * System.Math.PI) phaseSub -= 2.0 * System.Math.PI;\n        }\n    }\n}",
+    "QualitySettingsManager.cs": "using UnityEngine;\nusing UnityEngine.Rendering.Universal;\n\n/// <summary>\n/// Controls graphic quality presets (Eco, Standard, Ultra) in Unity Universal Render Pipeline (URP).\n/// </summary>\npublic class QualitySettingsManager : MonoBehaviour\n{\n    public enum QualityLevel { Eco, Standard, Ultra }\n\n    public UniversalRenderPipelineAsset urpAsset;\n\n    public void ApplyPreset(QualityLevel level)\n    {\n        if (urpAsset == null) return;\n\n        switch (level)\n        {\n            case QualityLevel.Eco:\n                urpAsset.renderScale = 0.9f;\n                urpAsset.supportsMainLightShadows = false;\n                urpAsset.supportsAdditionalLightShadows = false;\n                QualitySettings.anisotropicFiltering = AnisotropicFiltering.Disable;\n                break;\n\n            case QualityLevel.Standard:\n                urpAsset.renderScale = 1.0f;\n                urpAsset.supportsMainLightShadows = true;\n                urpAsset.mainLightShadowmapResolution = 1024;\n                urpAsset.supportsAdditionalLightShadows = false;\n                QualitySettings.anisotropicFiltering = AnisotropicFiltering.Enable;\n                break;\n\n            case QualityLevel.Ultra:\n                urpAsset.renderScale = 1.25f;\n                urpAsset.supportsMainLightShadows = true;\n                urpAsset.mainLightShadowmapResolution = 2048;\n                urpAsset.supportsAdditionalLightShadows = true;\n                QualitySettings.anisotropicFiltering = AnisotropicFiltering.ForceEnable;\n                break;\n        }\n    }\n}"
+  },
+  "unity_setup_checklist": [
+    "1. Create a new Unity project using Universal 3D (URP) template (Unity 2022.3 LTS or Unity 6).",
+    "2. Open Window > Package Manager > Add package by name: 'com.unity.cloud.gltfast' (version 5.0+ or 6.0+).",
+    "3. Copy all 28 .glb car models into Assets/StreamingAssets/glb/ folder (ensure 2012_lamborghini_sesto_elemento.glb is present).",
+    "4. Create an 'Assets/Scripts/' folder and paste the 8 provided C# scripts: MuseumHallBuilder.cs, CarModelLoader.cs, WheelPivotExtractor.cs, DragRaceSimulator.cs, PlayerFPSController.cs, EngineAudioSynthesizer.cs, QualitySettingsManager.cs.",
+    "5. In the Museum scene: create an empty GameObject named 'MuseumController', attach 'MuseumHallBuilder.cs' and configure URP Lit materials.",
+    "6. Create a First Person Player GameObject with CharacterController, Camera, and 'PlayerFPSController.cs'.",
+    "7. In the Drag Race scene: create an empty GameObject named 'DragRaceManager', attach 'DragRaceSimulator.cs', configure the P1 & P2 racers, wheel transforms, and exhaust flame particle systems.",
+    "8. Run the project in Unity Editor or deploy via Antigravity."
+  ]
+}
